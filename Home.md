@@ -6,7 +6,7 @@ These are the wireframes for my application
 ![](https://github.com/BorusuMeenakshi/googlemaps_weather/blob/master/documentation/hhh.png?raw=true)
 This is the registration page!!!
 
-https://github.com/BorusuMeenakshi/googlemaps_weather/blob/master/documentation/reg.PNG?raw=true
+![](https://github.com/BorusuMeenakshi/googlemaps_weather/blob/master/documentation/reg.PNG?raw=true)
 
 This is the Login Page!!!
 
